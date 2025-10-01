@@ -210,12 +210,14 @@ This project demonstrates how to implement a neural network from scratch in Rust
 ## Network Flow Diagram
 
 ```mermaid
-graph TD;
-    X[Input x (784)] --> Z1[Z1 = x·W1 + b1];
-    Z1 --> A1[A1 = ReLU(Z1)];
-    A1 --> Z2[Z2 = A1·W2 + b2];
-    Z2 --> A2[A2 = Softmax(Z2)];
-    A2 --> Y[Output Probabilities (10)]
+flowchart TD
+    X((Input Layer: x)) --> Z1[Linear Transformation: Z1 = W1·x + b1]
+    Z1 --> A1>Activation: ReLU(Z1)]
+    A1 --> Z2[Linear Transformation: Z2 = W2·A1 + b2]
+    Z2 --> A2((Output Layer: Softmax(Z2)))
+
+
+
 ```
 
 ---
