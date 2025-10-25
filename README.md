@@ -188,7 +188,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 - How to use `ndarray` for matrix math in Rust
 - How to implement neural network math (dot, mapv, insert_axis, etc.)
 - How to structure Rust code for numerical computing
-- How to write numerically stable code (softmax, in-place ops)
+- How to write numerically proper code which is stable(softmax,etc)
 
 ---
 
